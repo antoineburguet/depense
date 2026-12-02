@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mes dépenses</title>
+  <meta name="description" content="Suivi de mes dépenses à partir de l'export CSV de ma banque">
+  <meta name="theme-color" content="#0f172a">
+
+  <!-- PWA : installation sur l'écran d'accueil -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Dépenses">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="icon-192.png">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="view"></main>
+
+  <nav class="tabbar">
+    <button data-tab="summary" class="active"><span>📊</span>Résumé</button>
+    <button data-tab="list"><span>📋</span>Opérations</button>
+    <button data-tab="import"><span>⬆️</span>Importer</button>
+    <button data-tab="settings"><span>⚙️</span>Réglages</button>
+  </nav>
+
+  <div id="toast" role="status"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
